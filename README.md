@@ -1,15 +1,12 @@
-# Chaski Laravel
+# Generic guidelines
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/mexion/bedrock-usersv2.svg?style=flat-square)](https://packagist.org/packages/mexion/bedrock-usersv2)
-[![Total Downloads](https://img.shields.io/packagist/dt/mexion/bedrock-usersv2.svg?style=flat-square)](https://packagist.org/packages/mexion/bedrock-usersv2)
 
-# Bedrock Users
-
-# [Click for Documentation](https://mexion.github.io/bedrock-usersv2/)
+# [Click for Documentation](https://yormy.github.io/guidelines/)
 
 ## Security Vulnerabilities
-[Report security issues](https://mexion.github.io/bedrock-usersv2/general/report_security.html)
+[Report security issues](https://yormy.github.io/guidelines/general/report_security.html)
 
 ## License
 
-The MIT License (MIT). Please see [License File]((https://mexion.github.io/bedrock-usersv2/general/license.html) for more information.
+The MIT License (MIT). Please see [License File]((https://yormy.github.io/guidelines/general/license.html) for more information.
+
