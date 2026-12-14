@@ -17,3 +17,7 @@ Feel free to add and expand and discuss things
 * Workflow
 * ... and whatever else comes to mind
 
+
+## Resources
+https://handbook.interaction-design.org/library/backend/conventions--laravel.html
+https://spatie.be/guidelines/laravel-php

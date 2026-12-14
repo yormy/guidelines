@@ -207,6 +207,8 @@ Prefer `const` over `let`. Only use `let` to indicate that a variable will be re
 
 Variable names generally shouldn't be abbreviated.
 
+snakeCase
+
 ```js
 // Good
 function saveUser(user) {
